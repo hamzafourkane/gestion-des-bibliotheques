@@ -24,14 +24,14 @@ BiblioTech est une application desktop Java Swing pour la gestion complète d'un
 ##  Installation
 
 ### 1️⃣ Base de données
-1. Ouvrez votre outil d'administration (phpMyAdmin ou SQL Developer).
-2. Créez une nouvelle base nommée **bibliotheque_db**.
-3. Importez le script SQL : [`schema.sql`](schema.sql).
+1. Ouvrez votre outil d'administration (phpMyAdmin ou MySQL Workbench).
+2. Créez une nouvelle base nommée **gestion_biblio**.
+3. Importez le script SQL : [`schema.sql`](GestionBibliotheque/schema.sql).
 
 ### 2️⃣ Application
-1. Clonez le dépôt ou téléchargez le ZIP.
+1. Clonez le dépôt et ouvrez le dossier `GestionBibliotheque`.
 2. Importez dans Eclipse : `File > Import > Existing Projects into Workspace`.
-3. Ajoutez le driver JDBC : `Build Path > Configure Build Path > Add External JARs` (fichier .jar dans `/lib`).
+3. Ajoutez le driver JDBC : `Build Path > Configure Build Path > Add External JARs` (MySQL Connector/J à télécharger séparément).
 4. Configurez la connexion dans la classe `DbConnection.java` avec vos identifiants locaux.
 
 ---
@@ -39,7 +39,7 @@ BiblioTech est une application desktop Java Swing pour la gestion complète d'un
 ##  Démarrage rapide
 
 ###  Via Eclipse
-1. Localisez la classe principale : [`Main.java`](src/com/biblio/main/Main.java)
+1. Localisez la classe principale : [`Main.java`](GestionBibliotheque/src/com/biblio/main/Main.java)
 2. Clic droit > **Run As > Java Application**
 
 ###  Via Exécutable (si généré)
